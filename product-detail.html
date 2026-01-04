@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Smartphone - GloAfrix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌍</div>
+                <span>GloAfrix</span>
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products & services...">
+                <button>🔍</button>
+            </div>
+            
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Marketplace</a>
+                <a href="services.html">Services</a>
+                <a href="categories.html">Categories</a>
+                <a href="wallet.html">Wallet</a>
+                <a href="become-seller.html">Become a Seller/Provider</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="cart.html" style="font-size: 1.5rem; text-decoration: none;">🛒</a>
+                <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+                <a href="signup.html" class="btn btn-primary btn-sm">Start Up</a>
+            </div>
+
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="products.html">Products</a>
+            <span>›</span>
+            <a href="categories.html?cat=electronics">Electronics</a>
+            <span>›</span>
+            <span>Premium Smartphone</span>
+        </div>
+    </div>
+
+    <!-- Product Detail -->
+    <div class="container">
+        <div class="product-detail">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&h=600&fit=crop" alt="Product" class="main-image" id="mainImage">
+                <div class="thumbnail-images">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200&h=200&fit=crop" alt="Thumbnail" class="thumbnail active" onclick="changeImage(this)">
+                    <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=200&h=200&fit=crop" alt="Thumbnail" class="thumbnail" onclick="changeImage(this)">
+                    <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=200&h=200&fit=crop" alt="Thumbnail" class="thumbnail" onclick="changeImage(this)">
+                    <img src="https://images.unsplash.com/photo-1603088861589-f45c1e4f7b7d?w=200&h=200&fit=crop" alt="Thumbnail" class="thumbnail" onclick="changeImage(this)">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-details-info">
+                <h1>Premium Smartphone - 128GB</h1>
+                <div class="product-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-count">(248 reviews)</span>
+                </div>
+                
+                <div class="product-details-price">KOF 173,000</div>
+                
+                <div class="product-meta">
+                    <div class="product-meta-item">
+                        <span>🚚</span>
+                        <span>Free Shipping</span>
+                    </div>
+                    <div class="product-meta-item">
+                        <span>✓</span>
+                        <span>In Stock</span>
+                    </div>
+                    <div class="product-meta-item">
+                        <span>🔄</span>
+                        <span>30-Day Returns</span>
+                    </div>
+                </div>
+
+                <div class="product-description">
+                    <h3>Product Description</h3>
+                    <p>Experience flagship performance with the Premium Smartphone. Featuring a stunning 6.7-inch AMOLED display, powerful processor, and professional-grade camera system. Perfect for work, entertainment, and capturing life's moments.</p>
+                    <ul>
+                        <li>6.7" Super AMOLED Display (120Hz)</li>
+                        <li>12GB RAM + 128GB Storage</li>
+                        <li>Triple Camera System (108MP + 12MP + 5MP)</li>
+                        <li>5000mAh Battery with Fast Charging</li>
+                        <li>5G Connectivity</li>
+                    </ul>
+                </div>
+
+                <div class="product-options">
+                    <div class="option-group">
+                        <label>Color:</label>
+                        <div class="option-buttons">
+                            <button class="option-btn active">Midnight Black</button>
+                            <button class="option-btn">Ocean Blue</button>
+                            <button class="option-btn">Pearl White</button>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <label>Storage:</label>
+                        <div class="option-buttons">
+                            <button class="option-btn active">128GB</button>
+                            <button class="option-btn">256GB (+KOF 25,000)</button>
+                            <button class="option-btn">512GB (+KOF 50,000)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quantity-selector">
+                    <label><strong>Quantity:</strong></label>
+                    <button onclick="decreaseQuantity()">-</button>
+                    <input type="number" id="quantity" value="1" min="1" max="10">
+                    <button onclick="increaseQuantity()">+</button>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-secondary btn-lg" style="flex: 1;">Add to Cart</button>
+                    <button class="btn btn-primary btn-lg" style="flex: 1;">Buy Now</button>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+
+                <div class="vendor-info">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=120&h=120&fit=crop" alt="Vendor" class="vendor-avatar">
+                    <div style="flex: 1;">
+                        <h4>TechHub Ghana</h4>
+                        <p style="color: #666; font-size: 0.9rem;">Premium Electronics Retailer</p>
+                        <div class="vendor-stats">
+                            <span>★★★★★ (1,248 reviews)</span>
+                            <span>98% Positive</span>
+                        </div>
+                    </div>
+                    <a href="vendor-profile.html" class="btn btn-outline btn-sm">Visit Store</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabs Section -->
+        <div class="tabs">
+            <div class="tab-headers">
+                <div class="tab-header active" onclick="openTab('description')">Description</div>
+                <div class="tab-header" onclick="openTab('specifications')">Specifications</div>
+                <div class="tab-header" onclick="openTab('reviews')">Reviews (248)</div>
+                <div class="tab-header" onclick="openTab('shipping')">Shipping & Returns</div>
+            </div>
+
+            <div id="description" class="tab-content active">
+                <h3>Product Details</h3>
+                <p>The Premium Smartphone represents the pinnacle of mobile technology, designed for users who demand the best. With its stunning 6.7-inch Super AMOLED display featuring a 120Hz refresh rate, every interaction is smooth and responsive.</p>
+                <p>The triple camera system, headlined by a 108MP main sensor, captures stunning photos in any lighting condition. Whether you're shooting landscapes, portraits, or night scenes, the advanced AI processing ensures professional-quality results every time.</p>
+                <p>Powered by the latest processor and 12GB of RAM, this device handles multitasking, gaming, and productivity with ease. The 5000mAh battery keeps you going all day, while fast charging gets you back to 100% in under an hour.</p>
+            </div>
+
+            <div id="specifications" class="tab-content">
+                <h3>Technical Specifications</h3>
+                <table class="data-table">
+                    <tr>
+                        <td><strong>Display</strong></td>
+                        <td>6.7" Super AMOLED, 120Hz, 1440 x 3200 pixels</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Processor</strong></td>
+                        <td>Octa-core, 3.0 GHz</td>
+                    </tr>
+                    <tr>
+                        <td><strong>RAM</strong></td>
+                        <td>12GB</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Storage</strong></td>
+                        <td>128GB / 256GB / 512GB</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Main Camera</strong></td>
+                        <td>108MP (f/1.8) + 12MP Ultra-wide (f/2.2) + 5MP Macro (f/2.4)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Front Camera</strong></td>
+                        <td>32MP (f/2.2)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Battery</strong></td>
+                        <td>5000mAh, 65W Fast Charging</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Operating System</strong></td>
+                        <td>Android 13</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Connectivity</strong></td>
+                        <td>5G, Wi-Fi 6, Bluetooth 5.2, NFC</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div id="reviews" class="tab-content">
+                <h3>Customer Reviews</h3>
+                
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop" alt="Reviewer" class="reviewer-avatar">
+                            <div>
+                                <h4>Kwame Asante</h4>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <span class="review-date">2 days ago</span>
+                    </div>
+                    <p class="review-text">Excellent phone! The camera quality is outstanding and the battery lasts all day. Delivery was fast and the packaging was secure. Highly recommended!</p>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&h=96&fit=crop" alt="Reviewer" class="reviewer-avatar">
+                            <div>
+                                <h4>Ama Boateng</h4>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <span class="review-date">1 week ago</span>
+                    </div>
+                    <p class="review-text">Best purchase I've made this year. The display is gorgeous and the performance is smooth. TechHub Ghana provided excellent customer service.</p>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&h=96&fit=crop" alt="Reviewer" class="reviewer-avatar">
+                            <div>
+                                <h4>Kofi Mensah</h4>
+                                <div class="stars">★★★★☆</div>
+                            </div>
+                        </div>
+                        <span class="review-date">2 weeks ago</span>
+                    </div>
+                    <p class="review-text">Great phone overall. Camera is impressive, but I wish it had a headphone jack. Still, excellent value for money.</p>
+                </div>
+            </div>
+
+            <div id="shipping" class="tab-content">
+                <h3>Shipping & Returns</h3>
+                
+                <h4>Shipping Information</h4>
+                <p>We offer free shipping on all orders. Delivery typically takes 2-5 business days depending on your location.</p>
+                <ul>
+                    <li>Accra & Tema: 1-2 business days</li>
+                    <li>Major Cities: 2-3 business days</li>
+                    <li>Other Locations: 3-5 business days</li>
+                </ul>
+
+                <h4 style="margin-top: 2rem;">Returns Policy</h4>
+                <p>We offer a 30-day return policy on all products. Items must be in original condition with all accessories and packaging.</p>
+                <ul>
+                    <li>Free returns within 30 days</li>
+                    <li>Full refund or exchange</li>
+                    <li>Easy return process</li>
+                    <li>Customer service support available</li>
+                </ul>
+
+                <h4 style="margin-top: 2rem;">Warranty</h4>
+                <p>This product comes with a 1-year manufacturer warranty covering defects in materials and workmanship.</p>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="section-header" style="margin-top: 4rem;">
+            <h2>Related Products</h2>
+            <a href="products.html" class="see-all">See all →</a>
+        </div>
+        
+        <div class="grid grid-auto">
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Headphones" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Wireless Headphones</h3>
+                    <p class="product-vendor">AudioPro Kenya</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(312)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">KES 8,500</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop" alt="Phone Case" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Premium Phone Case</h3>
+                    <p class="product-vendor">Accessory Hub</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">(156)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">KOF 3,500</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?w=400&h=300&fit=crop" alt="Charger" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Fast Charger 65W</h3>
+                    <p class="product-vendor">PowerTech Ghana</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(234)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">KOF 5,800</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=400&h=300&fit=crop" alt="Screen Protector" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Tempered Glass Screen Protector</h3>
+                    <p class="product-vendor">Shield Pro</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">(189)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">KOF 1,200</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About GloAfrix</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Marketplace</h3>
+                <ul>
+                    <li><a href="products.html">Shop Products</a></li>
+                    <li><a href="services.html">Browse Services</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="#">Deals & Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Sell & Provide</h3>
+                <ul>
+                    <li><a href="seller-dashboard.html">Become a Seller</a></li>
+                    <li><a href="provider-dashboard.html">Become a Provider</a></li>
+                    <li><a href="#">Seller Hub</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GloAfrix. All rights reserved. Built for Africa, by Africa.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="products.html" class="mobile-nav-item active">
+                <span class="mobile-nav-icon">🛒</span>
+                <span>Products</span>
+            </a>
+            <a href="services.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">💼</span>
+                <span>Services</span>
+            </a>
+            <a href="cart.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛍️</span>
+                <span>Cart</span>
+            </a>
+            <a href="buyer-dashboard.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">👤</span>
+                <span>Account</span>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Image gallery
+        function changeImage(thumbnail) {
+            const mainImage = document.getElementById('mainImage');
+            mainImage.src = thumbnail.src.replace('w=200&h=200', 'w=800&h=600');
+            
+            document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+            thumbnail.classList.add('active');
+        }
+
+        // Quantity selector
+        function increaseQuantity() {
+            const input = document.getElementById('quantity');
+            if (parseInt(input.value) < parseInt(input.max)) {
+                input.value = parseInt(input.value) + 1;
+            }
+        }
+
+        function decreaseQuantity() {
+            const input = document.getElementById('quantity');
+            if (parseInt(input.value) > parseInt(input.min)) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        // Tabs
+        function openTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-header').forEach(header => {
+                header.classList.remove('active');
+            });
+            
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Option buttons
+        document.querySelectorAll('.option-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.parentElement.querySelectorAll('.option-btn').forEach(b => {
+                    b.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

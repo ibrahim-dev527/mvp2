@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Products - GloAfrix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌍</div>
+                <span>GloAfrix</span>
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products & services...">
+                <button>🔍</button>
+            </div>
+            
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Marketplace</a>
+                <a href="services.html">Services</a>
+                <a href="categories.html">Categories</a>
+                <a href="wallet.html">Wallet</a>
+                <a href="become-seller.html">Become a Seller/Provider</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="cart.html" style="font-size: 1.5rem; text-decoration: none;">🛒</a>
+                <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+                <a href="signup.html" class="btn btn-primary btn-sm">Start Up</a>
+            </div>
+
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <span>All Products</span>
+        </div>
+    </div>
+
+    <!-- Products Page -->
+    <div class="container">
+        <div class="page-layout">
+            <!-- Sidebar Filters -->
+            <div class="sidebar">
+                <h2 style="margin-bottom: 1.5rem;">Filters</h2>
+
+                <!-- Category Filter -->
+                <div class="filter-group">
+                    <h3>Category</h3>
+                    <div class="filter-option">
+                        <input type="checkbox" id="electronics" checked>
+                        <label for="electronics">Electronics (124)</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="fashion">
+                        <label for="fashion">Fashion (89)</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="beauty">
+                        <label for="beauty">Beauty (67)</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="home">
+                        <label for="home">Home & Living (156)</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="agriculture">
+                        <label for="agriculture">Agriculture (45)</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="industrial">
+                        <label for="industrial">Industrial (32)</label>
+                    </div>
+                </div>
+
+                <!-- Price Filter -->
+                <div class="filter-group">
+                    <h3>Price Range</h3>
+                    <div class="price-range">
+                        <input type="number" placeholder="Min" min="0">
+                        <span>-</span>
+                        <input type="number" placeholder="Max" min="0">
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="width: 100%; margin-top: 1rem;">Apply</button>
+                </div>
+
+                <!-- Rating Filter -->
+                <div class="filter-group">
+                    <h3>Rating</h3>
+                    <div class="filter-option">
+                        <input type="radio" name="rating" id="5star">
+                        <label for="5star">★★★★★ (5 Stars)</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="radio" name="rating" id="4star">
+                        <label for="4star">★★★★☆ (4+ Stars)</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="radio" name="rating" id="3star">
+                        <label for="3star">★★★☆☆ (3+ Stars)</label>
+                    </div>
+                </div>
+
+                <!-- Location Filter -->
+                <div class="filter-group">
+                    <h3>Ship From</h3>
+                    <div class="filter-option">
+                        <input type="checkbox" id="ghana">
+                        <label for="ghana">Ghana</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="nigeria">
+                        <label for="nigeria">Nigeria</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="kenya">
+                        <label for="kenya">Kenya</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="south-africa">
+                        <label for="south-africa">South Africa</label>
+                    </div>
+                </div>
+
+                <button class="btn btn-outline" style="width: 100%;">Clear All Filters</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                    <h1>All Products (513 items)</h1>
+                    <select style="padding: 0.75rem; border: 1px solid var(--border-light); border-radius: 8px; cursor: pointer;">
+                        <option>Sort by: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest First</option>
+                        <option>Best Rating</option>
+                        <option>Most Popular</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-auto">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <span class="product-badge">Hot Deal</span>
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop" alt="Smartphone" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Smartphone</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(248)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 173,000</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Headphones" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Wireless Headphones</h3>
+                            <p class="product-vendor">AudioPro Kenya</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(312)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KES 8,500</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <span class="product-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop" alt="Sneakers" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Sneakers</h3>
+                            <p class="product-vendor">FootWear Lagos</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(176)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">NGN 25,000 <span class="product-price-old">35,000</span></span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=300&fit=crop" alt="African Print Dress" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">African Print Dress</h3>
+                            <p class="product-vendor">Afro Fashion House</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(132)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">NGH 12,000</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400&h=300&fit=crop" alt="Shea Butter" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Organic Shea Butter</h3>
+                            <p class="product-vendor">Natural Beauty Co</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(456)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">GHS 50</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop" alt="Wooden Armchair" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Wooden Armchair</h3>
+                            <p class="product-vendor">HomeStyle SA</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(89)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">ZAR 1,600</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&h=300&fit=crop" alt="Coffee Beans" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Ethiopian Coffee Beans</h3>
+                            <p class="product-vendor">Addis Coffee Co</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(523)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">ETB 450</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <span class="product-badge" style="background: #E91E63;">Sale</span>
+                        <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?w=400&h=300&fit=crop" alt="Laptop" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Business Laptop</h3>
+                            <p class="product-vendor">TechZone Nigeria</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">NGN 450,000</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop" alt="Phone Case" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Phone Case</h3>
+                            <p class="product-vendor">Accessory Hub</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 3,500</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?w=400&h=300&fit=crop" alt="Charger" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Fast Charger 65W</h3>
+                            <p class="product-vendor">PowerTech Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(234)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 5,800</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 11 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=400&h=300&fit=crop" alt="Screen Protector" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Tempered Glass Screen Protector</h3>
+                            <p class="product-vendor">Shield Pro</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(189)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 1,200</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 12 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1593642532842-98d0fd5ebc1a?w=400&h=300&fit=crop" alt="Laptop Bag" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Laptop Bag</h3>
+                            <p class="product-vendor">BagMaster</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(276)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">NGN 18,500</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <a href="#">← Previous</a>
+                    <span class="active">1</span>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">4</a>
+                    <a href="#">5</a>
+                    <a href="#">Next →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About GloAfrix</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Marketplace</h3>
+                <ul>
+                    <li><a href="products.html">Shop Products</a></li>
+                    <li><a href="services.html">Browse Services</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="#">Deals & Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Sell & Provide</h3>
+                <ul>
+                    <li><a href="seller-dashboard.html">Become a Seller</a></li>
+                    <li><a href="provider-dashboard.html">Become a Provider</a></li>
+                    <li><a href="#">Seller Hub</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GloAfrix. All rights reserved. Built for Africa, by Africa.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="products.html" class="mobile-nav-item active">
+                <span class="mobile-nav-icon">🛒</span>
+                <span>Products</span>
+            </a>
+            <a href="services.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">💼</span>
+                <span>Services</span>
+            </a>
+            <a href="cart.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛍️</span>
+                <span>Cart</span>
+            </a>
+            <a href="buyer-dashboard.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">👤</span>
+                <span>Account</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

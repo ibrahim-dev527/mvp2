@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHub Ghana Store - GloAfrix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌍</div>
+                <span>GloAfrix</span>
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products & services...">
+                <button>🔍</button>
+            </div>
+            
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Marketplace</a>
+                <a href="services.html">Services</a>
+                <a href="categories.html">Categories</a>
+                <a href="wallet.html">Wallet</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="cart.html" style="font-size: 1.5rem; text-decoration: none;">🛒</a>
+                <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+                <a href="signup.html" class="btn btn-primary btn-sm">Start Up</a>
+            </div>
+
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Vendor Hero -->
+    <div style="background: linear-gradient(135deg, #F05A28, #E64A19); padding: 3rem 2rem; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(0,105,62,0.1) 35px, rgba(0,105,62,0.1) 70px); opacity: 0.3;"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop" alt="Store" style="width: 150px; height: 150px; border-radius: 50%; border: 5px solid white; object-fit: cover;">
+                <div style="flex: 1; color: white;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.5rem;">
+                        <h1 style="font-size: 2.5rem; margin: 0;">TechHub Ghana</h1>
+                        <span style="background: white; color: #00693E; padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.9rem; font-weight: 600;">✓ Verified</span>
+                    </div>
+                    <p style="font-size: 1.1rem; opacity: 0.95; margin-bottom: 1rem;">Your trusted source for premium electronics in Ghana</p>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                        <div>
+                            <div style="font-size: 1.5rem; font-weight: 700;">4.8 ★</div>
+                            <div style="font-size: 0.9rem; opacity: 0.9;">1,248 Reviews</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 1.5rem; font-weight: 700;">98%</div>
+                            <div style="font-size: 0.9rem; opacity: 0.9;">Positive Rating</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 1.5rem; font-weight: 700;">2,456</div>
+                            <div style="font-size: 0.9rem; opacity: 0.9;">Products Sold</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 1.5rem; font-weight: 700;">5 Years</div>
+                            <div style="font-size: 0.9rem; opacity: 0.9;">On GloAfrix</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <button class="btn btn-white btn-lg">Contact Seller</button>
+                    <button class="btn btn-outline-white btn-lg">Follow Store</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vendor Info Tabs -->
+    <div style="background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+        <div class="container" style="padding: 0;">
+            <div style="display: flex; gap: 2rem; overflow-x: auto;">
+                <a href="#products" style="padding: 1.5rem 1rem; border-bottom: 3px solid #F05A28; color: #F05A28; text-decoration: none; font-weight: 600; white-space: nowrap;">Products (47)</a>
+                <a href="#about" style="padding: 1.5rem 1rem; border-bottom: 3px solid transparent; color: #666; text-decoration: none; font-weight: 600; white-space: nowrap;">About Store</a>
+                <a href="#reviews" style="padding: 1.5rem 1rem; border-bottom: 3px solid transparent; color: #666; text-decoration: none; font-weight: 600; white-space: nowrap;">Reviews (1,248)</a>
+                <a href="#policies" style="padding: 1.5rem 1rem; border-bottom: 3px solid transparent; color: #666; text-decoration: none; font-weight: 600; white-space: nowrap;">Policies</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div style="display: grid; grid-template-columns: 280px 1fr; gap: 2rem;">
+            <!-- Sidebar -->
+            <div>
+                <!-- Store Categories -->
+                <div style="background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin-bottom: 2rem;">
+                    <h3 style="margin-bottom: 1rem;">Store Categories</h3>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <a href="#" style="color: #F05A28; text-decoration: none; font-weight: 600;">All Products (47)</a>
+                        <a href="#" style="color: #666; text-decoration: none;">Smartphones (15)</a>
+                        <a href="#" style="color: #666; text-decoration: none;">Laptops (12)</a>
+                        <a href="#" style="color: #666; text-decoration: none;">Accessories (20)</a>
+                    </div>
+                </div>
+
+                <!-- Store Info -->
+                <div style="background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin-bottom: 2rem;">
+                    <h3 style="margin-bottom: 1rem;">Store Information</h3>
+                    <div style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.9rem;">
+                        <div>
+                            <div style="color: #666; margin-bottom: 0.25rem;">📍 Location</div>
+                            <div style="font-weight: 600;">Accra, Ghana</div>
+                        </div>
+                        <div>
+                            <div style="color: #666; margin-bottom: 0.25rem;">📞 Phone</div>
+                            <div style="font-weight: 600;">+233 XX XXX XXXX</div>
+                        </div>
+                        <div>
+                            <div style="color: #666; margin-bottom: 0.25rem;">📧 Email</div>
+                            <div style="font-weight: 600;">info@techhub.gh</div>
+                        </div>
+                        <div>
+                            <div style="color: #666; margin-bottom: 0.25rem;">🕒 Response Time</div>
+                            <div style="font-weight: 600;">Within 2 hours</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trust Badges -->
+                <div style="background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+                    <h3 style="margin-bottom: 1rem;">Trust & Safety</h3>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span>✓</span>
+                            <span>Verified Seller</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span>✓</span>
+                            <span>Secure Payments</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span>✓</span>
+                            <span>Buyer Protection</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span>✓</span>
+                            <span>Fast Shipping</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <h2>All Products</h2>
+                    <select style="padding: 0.75rem; border: 1px solid var(--border-light); border-radius: 8px;">
+                        <option>Sort by: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest First</option>
+                        <option>Best Selling</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-auto">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <span class="product-badge">Hot Deal</span>
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop" alt="Smartphone" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Smartphone</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(248)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 173,000</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Headphones" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Wireless Headphones</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(312)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KES 8,500</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop" alt="Phone Case" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Phone Case</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 3,500</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?w=400&h=300&fit=crop" alt="Charger" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Fast Charger 65W</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(234)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 5,800</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <span class="product-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?w=400&h=300&fit=crop" alt="Laptop" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Business Laptop</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">NGN 450,000</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=400&h=300&fit=crop" alt="Screen Protector" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Tempered Glass Protector</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(189)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 1,200</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1593642532842-98d0fd5ebc1a?w=400&h=300&fit=crop" alt="Laptop Bag" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Laptop Bag</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(276)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">NGN 18,500</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <span class="product-badge" style="background: #00693E;">Featured</span>
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400&h=300&fit=crop" alt="Tablet" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Tablet 10"</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(187)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 85,000</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <button class="wishlist-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=300&fit=crop" alt="Smartwatch" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Fitness Smartwatch</h3>
+                            <p class="product-vendor">TechHub Ghana</p>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(143)</span>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">KOF 12,500</span>
+                                <button class="btn-add-cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <a href="#">← Previous</a>
+                    <span class="active">1</span>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">Next →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Store Section -->
+        <div id="about" style="margin-top: 4rem; background: white; padding: 3rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+            <h2 style="margin-bottom: 2rem;">About TechHub Ghana</h2>
+            <div class="grid grid-2" style="gap: 3rem;">
+                <div>
+                    <p style="color: #666; line-height: 1.8; margin-bottom: 1.5rem;">TechHub Ghana is your premier destination for high-quality electronics and accessories. With over 5 years of experience serving customers across Ghana and beyond, we pride ourselves on offering genuine products, competitive prices, and exceptional customer service.</p>
+                    
+                    <p style="color: #666; line-height: 1.8; margin-bottom: 1.5rem;">Our mission is to make technology accessible to everyone by providing the latest gadgets and devices at affordable prices. We work directly with manufacturers and authorized distributors to ensure every product we sell is authentic and backed by warranty.</p>
+
+                    <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Why Choose Us?</h3>
+                    <ul style="color: #666; line-height: 1.8;">
+                        <li>100% Authentic Products</li>
+                        <li>Competitive Pricing</li>
+                        <li>Fast & Reliable Delivery</li>
+                        <li>Excellent Customer Support</li>
+                        <li>Easy Returns & Exchanges</li>
+                        <li>Secure Payment Options</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 1rem;">Store Policies</h3>
+                    
+                    <div style="background: var(--bg-light); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                        <h4 style="margin-bottom: 0.5rem;">Shipping Policy</h4>
+                        <p style="font-size: 0.9rem; color: #666;">Free shipping on orders over GHS 500. Standard delivery takes 2-5 business days within Ghana.</p>
+                    </div>
+
+                    <div style="background: var(--bg-light); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                        <h4 style="margin-bottom: 0.5rem;">Return Policy</h4>
+                        <p style="font-size: 0.9rem; color: #666;">30-day return policy on all products. Items must be in original condition with all accessories.</p>
+                    </div>
+
+                    <div style="background: var(--bg-light); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                        <h4 style="margin-bottom: 0.5rem;">Warranty</h4>
+                        <p style="font-size: 0.9rem; color: #666;">All products come with manufacturer warranty. Extended warranty options available.</p>
+                    </div>
+
+                    <div style="background: var(--bg-light); padding: 1.5rem; border-radius: 12px;">
+                        <h4 style="margin-bottom: 0.5rem;">Payment Methods</h4>
+                        <p style="font-size: 0.9rem; color: #666;">We accept credit cards, mobile money (MTN, Vodafone), and bank transfers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reviews Section -->
+        <div id="reviews" style="margin-top: 4rem;">
+            <h2 style="margin-bottom: 2rem;">Customer Reviews (1,248)</h2>
+            
+            <div class="grid grid-3" style="margin-bottom: 3rem;">
+                <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="font-size: 3rem; font-weight: 700; color: #F05A28; margin-bottom: 0.5rem;">4.8</div>
+                    <div style="color: #FDB913; font-size: 1.5rem; margin-bottom: 0.5rem;">★★★★★</div>
+                    <p style="color: #666;">Overall Rating</p>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="font-size: 3rem; font-weight: 700; color: #00693E; margin-bottom: 0.5rem;">98%</div>
+                    <p style="color: #666;">Positive Feedback</p>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="font-size: 3rem; font-weight: 700; color: #0066FF; margin-bottom: 0.5rem;">1,248</div>
+                    <p style="color: #666;">Total Reviews</p>
+                </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop" alt="Reviewer" class="reviewer-avatar">
+                            <div>
+                                <h4>Kofi Asare</h4>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <span class="review-date">3 days ago</span>
+                    </div>
+                    <p style="font-weight: 600; margin-bottom: 0.5rem;">Premium Smartphone</p>
+                    <p class="review-text">Excellent service! The phone arrived quickly and was exactly as described. TechHub Ghana is my go-to store for electronics.</p>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&h=96&fit=crop" alt="Reviewer" class="reviewer-avatar">
+                            <div>
+                                <h4>Ama Boateng</h4>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <span class="review-date">1 week ago</span>
+                    </div>
+                    <p style="font-weight: 600; margin-bottom: 0.5rem;">Wireless Headphones</p>
+                    <p class="review-text">Great quality headphones at a competitive price. Fast delivery and excellent customer service. Highly recommend!</p>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&h=96&fit=crop" alt="Reviewer" class="reviewer-avatar">
+                            <div>
+                                <h4>Kwame Mensah</h4>
+                                <div class="stars">★★★★☆</div>
+                            </div>
+                        </div>
+                        <span class="review-date">2 weeks ago</span>
+                    </div>
+                    <p style="font-weight: 600; margin-bottom: 0.5rem;">Business Laptop</p>
+                    <p class="review-text">Good laptop for the price. Minor delay in delivery but the seller kept me informed. Overall satisfied with the purchase.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About GloAfrix</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Marketplace</h3>
+                <ul>
+                    <li><a href="products.html">Shop Products</a></li>
+                    <li><a href="services.html">Browse Services</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="#">Deals & Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Sell & Provide</h3>
+                <ul>
+                    <li><a href="seller-dashboard.html">Become a Seller</a></li>
+                    <li><a href="provider-dashboard.html">Become a Provider</a></li>
+                    <li><a href="#">Seller Hub</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GloAfrix. All rights reserved. Built for Africa, by Africa.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="products.html" class="mobile-nav-item active">
+                <span class="mobile-nav-icon">🛒</span>
+                <span>Products</span>
+            </a>
+            <a href="services.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">💼</span>
+                <span>Services</span>
+            </a>
+            <a href="cart.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛍️</span>
+                <span>Cart</span>
+            </a>
+            <a href="buyer-dashboard.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">👤</span>
+                <span>Account</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

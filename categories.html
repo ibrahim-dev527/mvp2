@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Categories - GloAfrix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌍</div>
+                <span>GloAfrix</span>
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products & services...">
+                <button>🔍</button>
+            </div>
+            
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Marketplace</a>
+                <a href="services.html">Services</a>
+                <a href="categories.html">Categories</a>
+                <a href="wallet.html">Wallet</a>
+                <a href="become-seller.html">Become a Seller/Provider</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="cart.html" style="font-size: 1.5rem; text-decoration: none;">🛒</a>
+                <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+                <a href="signup.html" class="btn btn-primary btn-sm">Start Up</a>
+            </div>
+
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <div style="background: linear-gradient(135deg, #F05A28, #E64A19); padding: 3rem 2rem; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(0,105,62,0.1) 35px, rgba(0,105,62,0.1) 70px); opacity: 0.3;"></div>
+        <div class="container" style="position: relative; z-index: 1; padding: 2rem;">
+            <h1 style="color: white; font-size: 3rem; margin-bottom: 1rem;">Browse All Categories</h1>
+            <p style="color: white; font-size: 1.25rem; opacity: 0.95;">Discover products and services across all categories</p>
+        </div>
+    </div>
+
+    <!-- Categories Page -->
+    <div class="container">
+        <!-- Product Categories -->
+        <div style="margin-bottom: 4rem;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 2rem; display: flex; align-items: center; gap: 1rem;">
+                <span style="font-size: 2rem;">🛒</span>
+                Product Categories
+            </h2>
+
+            <div class="grid grid-4">
+                <!-- Electronics -->
+                <a href="products.html?category=electronics" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #0066FF, #0052CC); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">📱</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Electronics</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Phones, laptops, accessories & more</p>
+                    <span style="color: #0066FF; font-weight: 600;">124 Products →</span>
+                </a>
+
+                <!-- Fashion -->
+                <a href="products.html?category=fashion" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #F05A28, #E64A19); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">👗</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Fashion</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Clothing, shoes, accessories</p>
+                    <span style="color: #F05A28; font-weight: 600;">89 Products →</span>
+                </a>
+
+                <!-- Beauty -->
+                <a href="products.html?category=beauty" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #E91E63, #C2185B); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">💄</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Beauty & Personal Care</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Skincare, makeup, haircare</p>
+                    <span style="color: #E91E63; font-weight: 600;">67 Products →</span>
+                </a>
+
+                <!-- Home & Living -->
+                <a href="products.html?category=home" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #00693E, #00502D); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">🛋️</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Home & Living</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Furniture, decor, appliances</p>
+                    <span style="color: #00693E; font-weight: 600;">156 Products →</span>
+                </a>
+
+                <!-- Agriculture -->
+                <a href="products.html?category=agriculture" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #FDB913, #F9A825); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">🌾</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Agriculture</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Seeds, tools, produce</p>
+                    <span style="color: #F9A825; font-weight: 600;">45 Products →</span>
+                </a>
+
+                <!-- Industrial -->
+                <a href="products.html?category=industrial" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #607D8B, #455A64); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">🏭</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Industrial Machinery</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Equipment, tools, supplies</p>
+                    <span style="color: #607D8B; font-weight: 600;">32 Products →</span>
+                </a>
+
+                <!-- Food & Beverages -->
+                <a href="products.html?category=food" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #FF5722, #E64A19); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">🍽️</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Food & Beverages</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Groceries, drinks, snacks</p>
+                    <span style="color: #FF5722; font-weight: 600;">98 Products →</span>
+                </a>
+
+                <!-- Sports & Fitness -->
+                <a href="products.html?category=sports" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #4CAF50, #388E3C); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">⚽</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Sports & Fitness</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Equipment, apparel, supplements</p>
+                    <span style="color: #4CAF50; font-weight: 600;">54 Products →</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Service Categories -->
+        <div>
+            <h2 style="font-size: 2.5rem; margin-bottom: 2rem; display: flex; align-items: center; gap: 1rem;">
+                <span style="font-size: 2rem;">💼</span>
+                Service Categories
+            </h2>
+
+            <div class="grid grid-4">
+                <!-- Web Development -->
+                <a href="services.html?category=web-dev" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #2196F3, #1976D2); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">💻</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Web Development</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Websites, web apps, e-commerce</p>
+                    <span style="color: #2196F3; font-weight: 600;">45 Providers →</span>
+                </a>
+
+                <!-- Graphic Design -->
+                <a href="services.html?category=graphics" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #9C27B0, #7B1FA2); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">🎨</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Graphic Design</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Logos, branding, illustration</p>
+                    <span style="color: #9C27B0; font-weight: 600;">67 Providers →</span>
+                </a>
+
+                <!-- Digital Marketing -->
+                <a href="services.html?category=marketing" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #FF9800, #F57C00); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">📢</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Digital Marketing</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">SEO, social media, ads</p>
+                    <span style="color: #FF9800; font-weight: 600;">54 Providers →</span>
+                </a>
+
+                <!-- Content Writing -->
+                <a href="services.html?category=writing" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #00BCD4, #0097A7); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">✍️</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Content Writing</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Articles, blogs, copywriting</p>
+                    <span style="color: #00BCD4; font-weight: 600;">78 Providers →</span>
+                </a>
+
+                <!-- Photography -->
+                <a href="services.html?category=photography" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #795548, #5D4037); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">📷</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Photography</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Events, products, portraits</p>
+                    <span style="color: #795548; font-weight: 600;">41 Providers →</span>
+                </a>
+
+                <!-- Video Editing -->
+                <a href="services.html?category=video" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #F44336, #D32F2F); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">🎬</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Video Editing</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Production, editing, animation</p>
+                    <span style="color: #F44336; font-weight: 600;">38 Providers →</span>
+                </a>
+
+                <!-- Delivery Services -->
+                <a href="services.html?category=delivery" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #00693E, #00502D); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">🚚</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Delivery Services</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Courier, logistics, freight</p>
+                    <span style="color: #00693E; font-weight: 600;">23 Providers →</span>
+                </a>
+
+                <!-- Business Consulting -->
+                <a href="services.html?category=consulting" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); text-decoration: none; transition: all 0.3s; display: block;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.08)'">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #3F51B5, #303F9F); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin-bottom: 1.5rem;">💼</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #1A1A1A;">Business Consulting</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Strategy, finance, operations</p>
+                    <span style="color: #3F51B5; font-weight: 600;">29 Providers →</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About GloAfrix</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Marketplace</h3>
+                <ul>
+                    <li><a href="products.html">Shop Products</a></li>
+                    <li><a href="services.html">Browse Services</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="#">Deals & Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Sell & Provide</h3>
+                <ul>
+                    <li><a href="seller-dashboard.html">Become a Seller</a></li>
+                    <li><a href="provider-dashboard.html">Become a Provider</a></li>
+                    <li><a href="#">Seller Hub</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GloAfrix. All rights reserved. Built for Africa, by Africa.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="products.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛒</span>
+                <span>Products</span>
+            </a>
+            <a href="services.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">💼</span>
+                <span>Services</span>
+            </a>
+            <a href="cart.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛍️</span>
+                <span>Cart</span>
+            </a>
+            <a href="buyer-dashboard.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">👤</span>
+                <span>Account</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wallet - GloAfrix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌍</div>
+                <span>GloAfrix</span>
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products & services...">
+                <button>🔍</button>
+            </div>
+            
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Marketplace</a>
+                <a href="services.html">Services</a>
+                <a href="categories.html">Categories</a>
+                <a href="wallet.html">Wallet</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop" alt="User" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+                    <span style="font-weight: 600;">John Doe</span>
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Wallet Page -->
+    <div class="container">
+        <h1 style="margin-bottom: 2rem;">My Wallet</h1>
+
+        <!-- Balance Cards -->
+        <div class="grid grid-3" style="margin-bottom: 3rem;">
+            <div style="background: linear-gradient(135deg, #00693E, #00502D); padding: 2rem; border-radius: 12px; color: white; box-shadow: 0 8px 25px rgba(0,105,62,0.2);">
+                <h3 style="font-size: 0.95rem; opacity: 0.9; margin-bottom: 1rem;">Available Balance</h3>
+                <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 1.5rem;">$3,450.50</div>
+                <button class="btn btn-white" style="width: 100%;">Withdraw Funds</button>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #0066FF, #0052CC); padding: 2rem; border-radius: 12px; color: white; box-shadow: 0 8px 25px rgba(0,102,255,0.2);">
+                <h3 style="font-size: 0.95rem; opacity: 0.9; margin-bottom: 1rem;">Pending Balance</h3>
+                <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 1.5rem;">$1,200.00</div>
+                <p style="font-size: 0.9rem; opacity: 0.9;">Available in 3-5 days</p>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #F05A28, #E64A19); padding: 2rem; border-radius: 12px; color: white; box-shadow: 0 8px 25px rgba(240,90,40,0.2);">
+                <h3 style="font-size: 0.95rem; opacity: 0.9; margin-bottom: 1rem;">Total Earned</h3>
+                <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 1.5rem;">$18,750.00</div>
+                <p style="font-size: 0.9rem; opacity: 0.9;">Lifetime earnings</p>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin-bottom: 3rem;">
+            <h2 style="margin-bottom: 1.5rem;">Quick Actions</h2>
+            <div class="grid grid-4">
+                <button class="btn btn-success btn-full">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">💰</div>
+                    <div>Add Funds</div>
+                </button>
+                <button class="btn btn-primary btn-full">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">🏦</div>
+                    <div>Withdraw</div>
+                </button>
+                <button class="btn btn-secondary btn-full">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">↔️</div>
+                    <div>Transfer</div>
+                </button>
+                <button class="btn btn-outline btn-full">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📊</div>
+                    <div>Reports</div>
+                </button>
+            </div>
+        </div>
+
+        <!-- Payment Methods -->
+        <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin-bottom: 3rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <h2>Payment Methods</h2>
+                <button class="btn btn-primary btn-sm">+ Add Method</button>
+            </div>
+
+            <div class="grid grid-2">
+                <div style="border: 2px solid var(--border-light); padding: 1.5rem; border-radius: 12px;">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                        <div style="font-size: 2rem;">💳</div>
+                        <span style="background: #E8F5E9; color: #2E7D32; padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600;">Default</span>
+                    </div>
+                    <h3 style="margin-bottom: 0.5rem;">Visa •••• 4242</h3>
+                    <p style="color: #666; font-size: 0.9rem;">Expires 12/2028</p>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                        <button class="btn btn-sm btn-outline">Edit</button>
+                        <button class="btn btn-sm btn-outline" style="color: #C62828; border-color: #C62828;">Remove</button>
+                    </div>
+                </div>
+
+                <div style="border: 2px solid var(--border-light); padding: 1.5rem; border-radius: 12px;">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                        <div style="font-size: 2rem;">📱</div>
+                    </div>
+                    <h3 style="margin-bottom: 0.5rem;">MTN Mobile Money</h3>
+                    <p style="color: #666; font-size: 0.9rem;">+233 XX XXX 4567</p>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                        <button class="btn btn-sm btn-outline">Edit</button>
+                        <button class="btn btn-sm btn-outline" style="color: #C62828; border-color: #C62828;">Remove</button>
+                    </div>
+                </div>
+
+                <div style="border: 2px solid var(--border-light); padding: 1.5rem; border-radius: 12px;">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                        <div style="font-size: 2rem;">🏦</div>
+                    </div>
+                    <h3 style="margin-bottom: 0.5rem;">Bank Account</h3>
+                    <p style="color: #666; font-size: 0.9rem;">Ecobank •••• 1234</p>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                        <button class="btn btn-sm btn-outline">Edit</button>
+                        <button class="btn btn-sm btn-outline" style="color: #C62828; border-color: #C62828;">Remove</button>
+                    </div>
+                </div>
+
+                <div style="border: 2px dashed var(--border-light); padding: 1.5rem; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s;" onmouseover="this.style.borderColor='var(--primary-orange)'; this.style.background='var(--bg-light)'" onmouseout="this.style.borderColor='var(--border-light)'; this.style.background='white'">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">➕</div>
+                    <h3>Add New Method</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Transaction History -->
+        <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+                <h2>Transaction History</h2>
+                <div style="display: flex; gap: 1rem;">
+                    <select style="padding: 0.5rem 1rem; border: 1px solid var(--border-light); border-radius: 8px;">
+                        <option>All Transactions</option>
+                        <option>Credits</option>
+                        <option>Debits</option>
+                        <option>Withdrawals</option>
+                    </select>
+                    <button class="btn btn-outline btn-sm">Export</button>
+                </div>
+            </div>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Transaction</th>
+                        <th>Method</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Jan 05, 2026</td>
+                        <td>
+                            <strong>Payment received</strong>
+                            <p style="font-size: 0.85rem; color: #666;">Order #GLA-2024-008</p>
+                        </td>
+                        <td>Credit Card</td>
+                        <td style="color: #00693E; font-weight: 700;">+$500.00</td>
+                        <td><span class="status-badge completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>Jan 04, 2026</td>
+                        <td>
+                            <strong>Withdrawal</strong>
+                            <p style="font-size: 0.85rem; color: #666;">To Bank Account</p>
+                        </td>
+                        <td>Bank Transfer</td>
+                        <td style="color: #C62828; font-weight: 700;">-$1,200.00</td>
+                        <td><span class="status-badge pending">Processing</span></td>
+                    </tr>
+                    <tr>
+                        <td>Jan 03, 2026</td>
+                        <td>
+                            <strong>Payment received</strong>
+                            <p style="font-size: 0.85rem; color: #666;">Order #GLA-2024-007</p>
+                        </td>
+                        <td>Mobile Money</td>
+                        <td style="color: #00693E; font-weight: 700;">+$350.00</td>
+                        <td><span class="status-badge completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>Jan 02, 2026</td>
+                        <td>
+                            <strong>Service payment</strong>
+                            <p style="font-size: 0.85rem; color: #666;">Service #SRV-2024-015</p>
+                        </td>
+                        <td>Wallet Balance</td>
+                        <td style="color: #C62828; font-weight: 700;">-$800.00</td>
+                        <td><span class="status-badge completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>Jan 01, 2026</td>
+                        <td>
+                            <strong>Payment received</strong>
+                            <p style="font-size: 0.85rem; color: #666;">Order #GLA-2024-006</p>
+                        </td>
+                        <td>Credit Card</td>
+                        <td style="color: #00693E; font-weight: 700;">+$1,500.00</td>
+                        <td><span class="status-badge completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>Dec 30, 2025</td>
+                        <td>
+                            <strong>Refund issued</strong>
+                            <p style="font-size: 0.85rem; color: #666;">Order #GLA-2024-004</p>
+                        </td>
+                        <td>Original Method</td>
+                        <td style="color: #00693E; font-weight: 700;">+$250.00</td>
+                        <td><span class="status-badge completed">Completed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Pagination -->
+            <div class="pagination" style="margin-top: 2rem;">
+                <a href="#">← Previous</a>
+                <span class="active">1</span>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">4</a>
+                <a href="#">Next →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About GloAfrix</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Marketplace</h3>
+                <ul>
+                    <li><a href="products.html">Shop Products</a></li>
+                    <li><a href="services.html">Browse Services</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="#">Deals & Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Sell & Provide</h3>
+                <ul>
+                    <li><a href="seller-dashboard.html">Become a Seller</a></li>
+                    <li><a href="provider-dashboard.html">Become a Provider</a></li>
+                    <li><a href="#">Seller Hub</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GloAfrix. All rights reserved. Built for Africa, by Africa.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="products.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛒</span>
+                <span>Products</span>
+            </a>
+            <a href="services.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">💼</span>
+                <span>Services</span>
+            </a>
+            <a href="wallet.html" class="mobile-nav-item active">
+                <span class="mobile-nav-icon">💰</span>
+                <span>Wallet</span>
+            </a>
+            <a href="buyer-dashboard.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">👤</span>
+                <span>Account</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

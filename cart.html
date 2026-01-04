@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - GloAfrix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌍</div>
+                <span>GloAfrix</span>
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products & services...">
+                <button>🔍</button>
+            </div>
+            
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Marketplace</a>
+                <a href="services.html">Services</a>
+                <a href="categories.html">Categories</a>
+                <a href="wallet.html">Wallet</a>
+                <a href="become-seller.html">Become a Seller/Provider</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="cart.html" style="font-size: 1.5rem; text-decoration: none; position: relative;">
+                    🛒
+                    <span style="position: absolute; top: -5px; right: -10px; background: #F05A28; color: white; border-radius: 50%; width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; font-size: 0.75rem;">3</span>
+                </a>
+                <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+                <a href="signup.html" class="btn btn-primary btn-sm">Start Up</a>
+            </div>
+
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <span>Shopping Cart</span>
+        </div>
+    </div>
+
+    <!-- Cart Page -->
+    <div class="container">
+        <h1 style="margin-bottom: 2rem;">Shopping Cart (3 items)</h1>
+        
+        <div class="cart-page">
+            <!-- Cart Items -->
+            <div class="cart-items">
+                <h2 style="margin-bottom: 1.5rem;">Your Items</h2>
+                
+                <!-- Cart Item 1 -->
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=240&h=240&fit=crop" alt="Product" class="cart-item-image">
+                    <div class="cart-item-details">
+                        <h3>Premium Smartphone - 128GB</h3>
+                        <p style="color: #666; margin-bottom: 0.5rem;">Sold by: TechHub Ghana</p>
+                        <p style="color: #666; margin-bottom: 0.5rem;">Color: Midnight Black | Storage: 128GB</p>
+                        <div class="cart-item-price">KOF 173,000</div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-selector">
+                                <button onclick="updateQuantity(1, -1)">-</button>
+                                <input type="number" id="qty1" value="1" min="1" max="10" style="width: 50px;">
+                                <button onclick="updateQuantity(1, 1)">+</button>
+                            </div>
+                            <button class="btn btn-sm" style="border: 1px solid #E5E5E5; background: white; color: #666;" onclick="removeItem(1)">Remove</button>
+                            <button class="btn btn-sm" style="border: 1px solid #E5E5E5; background: white; color: #666;">Save for Later</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="cart-item-price" id="total1">KOF 173,000</div>
+                    </div>
+                </div>
+
+                <!-- Cart Item 2 -->
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=240&h=240&fit=crop" alt="Product" class="cart-item-image">
+                    <div class="cart-item-details">
+                        <h3>Wireless Headphones</h3>
+                        <p style="color: #666; margin-bottom: 0.5rem;">Sold by: AudioPro Kenya</p>
+                        <p style="color: #666; margin-bottom: 0.5rem;">Color: Black</p>
+                        <div class="cart-item-price">KES 8,500</div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-selector">
+                                <button onclick="updateQuantity(2, -1)">-</button>
+                                <input type="number" id="qty2" value="1" min="1" max="10" style="width: 50px;">
+                                <button onclick="updateQuantity(2, 1)">+</button>
+                            </div>
+                            <button class="btn btn-sm" style="border: 1px solid #E5E5E5; background: white; color: #666;" onclick="removeItem(2)">Remove</button>
+                            <button class="btn btn-sm" style="border: 1px solid #E5E5E5; background: white; color: #666;">Save for Later</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="cart-item-price" id="total2">KES 8,500</div>
+                    </div>
+                </div>
+
+                <!-- Cart Item 3 -->
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=240&h=240&fit=crop" alt="Product" class="cart-item-image">
+                    <div class="cart-item-details">
+                        <h3>Organic Shea Butter - 500g</h3>
+                        <p style="color: #666; margin-bottom: 0.5rem;">Sold by: Natural Beauty Co</p>
+                        <p style="color: #666; margin-bottom: 0.5rem;">Size: 500g</p>
+                        <div class="cart-item-price">GHS 50</div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-selector">
+                                <button onclick="updateQuantity(3, -1)">-</button>
+                                <input type="number" id="qty3" value="2" min="1" max="10" style="width: 50px;">
+                                <button onclick="updateQuantity(3, 1)">+</button>
+                            </div>
+                            <button class="btn btn-sm" style="border: 1px solid #E5E5E5; background: white; color: #666;" onclick="removeItem(3)">Remove</button>
+                            <button class="btn btn-sm" style="border: 1px solid #E5E5E5; background: white; color: #666;">Save for Later</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="cart-item-price" id="total3">GHS 100</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+                <h3>Order Summary</h3>
+                
+                <div class="summary-row">
+                    <span>Subtotal (3 items)</span>
+                    <span id="subtotal">$750.00</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span style="color: #00693E;">FREE</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Tax</span>
+                    <span id="tax">$45.00</span>
+                </div>
+                
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="total" style="color: #F05A28;">$795.00</span>
+                </div>
+
+                <button class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;" onclick="proceedToCheckout()">Proceed to Checkout</button>
+                <a href="products.html" class="btn btn-outline" style="width: 100%; text-align: center;">Continue Shopping</a>
+
+                <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #E5E5E5;">
+                    <h4 style="margin-bottom: 1rem;">Promo Code</h4>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <input type="text" placeholder="Enter code" style="flex: 1; padding: 0.75rem; border: 1px solid #E5E5E5; border-radius: 8px;">
+                        <button class="btn btn-secondary">Apply</button>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem; padding: 1rem; background: #FFF5F0; border-radius: 8px;">
+                    <h4 style="margin-bottom: 0.5rem;">💳 Secure Payment</h4>
+                    <p style="font-size: 0.9rem; color: #666;">Your payment information is encrypted and secure.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recommended Products -->
+        <div class="section-header" style="margin-top: 4rem;">
+            <h2>You May Also Like</h2>
+            <a href="products.html" class="see-all">See all →</a>
+        </div>
+        
+        <div class="grid grid-auto">
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop" alt="Phone Case" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Premium Phone Case</h3>
+                    <p class="product-vendor">Accessory Hub</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">(156)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">KOF 3,500</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?w=400&h=300&fit=crop" alt="Charger" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Fast Charger 65W</h3>
+                    <p class="product-vendor">PowerTech Ghana</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(234)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">KOF 5,800</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=400&h=300&fit=crop" alt="Screen Protector" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Tempered Glass Screen Protector</h3>
+                    <p class="product-vendor">Shield Pro</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">(189)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">KOF 1,200</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <button class="wishlist-btn">♡</button>
+                <img src="https://images.unsplash.com/photo-1593642532842-98d0fd5ebc1a?w=400&h=300&fit=crop" alt="Laptop Bag" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Premium Laptop Bag</h3>
+                    <p class="product-vendor">BagMaster</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(276)</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">NGN 18,500</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About GloAfrix</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Marketplace</h3>
+                <ul>
+                    <li><a href="products.html">Shop Products</a></li>
+                    <li><a href="services.html">Browse Services</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="#">Deals & Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Sell & Provide</h3>
+                <ul>
+                    <li><a href="seller-dashboard.html">Become a Seller</a></li>
+                    <li><a href="provider-dashboard.html">Become a Provider</a></li>
+                    <li><a href="#">Seller Hub</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GloAfrix. All rights reserved. Built for Africa, by Africa.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="products.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛒</span>
+                <span>Products</span>
+            </a>
+            <a href="services.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">💼</span>
+                <span>Services</span>
+            </a>
+            <a href="cart.html" class="mobile-nav-item active">
+                <span class="mobile-nav-icon">🛍️</span>
+                <span>Cart</span>
+            </a>
+            <a href="buyer-dashboard.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">👤</span>
+                <span>Account</span>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Update quantity
+        function updateQuantity(itemId, change) {
+            const input = document.getElementById(`qty${itemId}`);
+            const newValue = parseInt(input.value) + change;
+            
+            if (newValue >= parseInt(input.min) && newValue <= parseInt(input.max)) {
+                input.value = newValue;
+                updateItemTotal(itemId);
+                updateCartSummary();
+            }
+        }
+
+        // Update item total
+        function updateItemTotal(itemId) {
+            const qty = parseInt(document.getElementById(`qty${itemId}`).value);
+            const prices = {
+                1: 173000,
+                2: 8500,
+                3: 50
+            };
+            const total = prices[itemId] * qty;
+            document.getElementById(`total${itemId}`).textContent = formatCurrency(total, itemId);
+        }
+
+        // Format currency based on item
+        function formatCurrency(amount, itemId) {
+            const currencies = {
+                1: 'KOF ',
+                2: 'KES ',
+                3: 'GHS '
+            };
+            return currencies[itemId] + amount.toLocaleString();
+        }
+
+        // Remove item
+        function removeItem(itemId) {
+            if (confirm('Remove this item from your cart?')) {
+                // In a real app, this would remove from database
+                alert('Item removed from cart');
+                // Reload or update UI
+            }
+        }
+
+        // Update cart summary
+        function updateCartSummary() {
+            // In a real app, this would calculate based on actual prices
+            const subtotal = 750;
+            const tax = subtotal * 0.06;
+            const total = subtotal + tax;
+            
+            document.getElementById('subtotal').textContent = '$' + subtotal.toFixed(2);
+            document.getElementById('tax').textContent = '$' + tax.toFixed(2);
+            document.getElementById('total').textContent = '$' + total.toFixed(2);
+        }
+
+        // Proceed to checkout
+        function proceedToCheckout() {
+            window.location.href = 'checkout.html';
+        }
+
+        // Initialize totals
+        document.addEventListener('DOMContentLoaded', function() {
+            updateItemTotal(3); // Update the item with qty 2
+        });
+    </script>
+</body>
+</html>

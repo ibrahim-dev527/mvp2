@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - GloAfrix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌍</div>
+                <span>GloAfrix</span>
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products & services...">
+                <button>🔍</button>
+            </div>
+            
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Marketplace</a>
+                <a href="services.html">Services</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop" alt="User" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+                    <span style="font-weight: 600;">John Doe</span>
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="cart.html">Cart</a>
+            <span>›</span>
+            <span>Checkout</span>
+        </div>
+    </div>
+
+    <!-- Checkout Page -->
+    <div class="container">
+        <!-- Progress Steps -->
+        <div class="checkout-steps">
+            <div class="step completed">
+                <div class="step-number">✓</div>
+                <span>Cart</span>
+            </div>
+            <div style="flex: 1; height: 2px; background: var(--border-light);"></div>
+            <div class="step active">
+                <div class="step-number">2</div>
+                <span>Checkout</span>
+            </div>
+            <div style="flex: 1; height: 2px; background: var(--border-light);"></div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <span>Payment</span>
+            </div>
+            <div style="flex: 1; height: 2px; background: var(--border-light);"></div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <span>Confirm</span>
+            </div>
+        </div>
+
+        <div class="checkout-container">
+            <!-- Checkout Form -->
+            <div>
+                <!-- Shipping Information -->
+                <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin-bottom: 2rem;">
+                    <h2 style="margin-bottom: 1.5rem;">Shipping Information</h2>
+                    
+                    <form>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" value="John" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" value="Doe" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" value="john.doe@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" value="+233 XX XXX XXXX" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Street Address</label>
+                            <input type="text" placeholder="123 Main Street" required>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label>City</label>
+                                <input type="text" placeholder="Accra" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Region/State</label>
+                                <select required>
+                                    <option value="">Select Region</option>
+                                    <option value="greater-accra">Greater Accra</option>
+                                    <option value="ashanti">Ashanti</option>
+                                    <option value="central">Central</option>
+                                    <option value="western">Western</option>
+                                    <option value="eastern">Eastern</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label>Postal Code</label>
+                                <input type="text" placeholder="GA-123-4567">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Country</label>
+                                <select required>
+                                    <option value="ghana">Ghana</option>
+                                    <option value="nigeria">Nigeria</option>
+                                    <option value="kenya">Kenya</option>
+                                    <option value="south-africa">South Africa</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Additional Notes (Optional)</label>
+                            <textarea placeholder="Any special delivery instructions..."></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Payment Method -->
+                <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+                    <h2 style="margin-bottom: 1.5rem;">Payment Method</h2>
+                    
+                    <div class="payment-methods">
+                        <div class="payment-method active">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">💳</div>
+                            <strong>Credit Card</strong>
+                        </div>
+
+                        <div class="payment-method">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📱</div>
+                            <strong>Mobile Money</strong>
+                        </div>
+
+                        <div class="payment-method">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🏦</div>
+                            <strong>Bank Transfer</strong>
+                        </div>
+
+                        <div class="payment-method">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">💰</div>
+                            <strong>Wallet</strong>
+                        </div>
+                    </div>
+
+                    <!-- Credit Card Form -->
+                    <div style="margin-top: 2rem;">
+                        <div class="form-group">
+                            <label>Card Number</label>
+                            <input type="text" placeholder="1234 5678 9012 3456" maxlength="19">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label>Expiry Month</label>
+                                <select>
+                                    <option value="">MM</option>
+                                    <option value="01">01</option>
+                                    <option value="02">02</option>
+                                    <option value="03">03</option>
+                                    <option value="04">04</option>
+                                    <option value="05">05</option>
+                                    <option value="06">06</option>
+                                    <option value="07">07</option>
+                                    <option value="08">08</option>
+                                    <option value="09">09</option>
+                                    <option value="10">10</option>
+                                    <option value="11">11</option>
+                                    <option value="12">12</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Expiry Year</label>
+                                <select>
+                                    <option value="">YY</option>
+                                    <option value="26">2026</option>
+                                    <option value="27">2027</option>
+                                    <option value="28">2028</option>
+                                    <option value="29">2029</option>
+                                    <option value="30">2030</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" placeholder="123" maxlength="4">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Cardholder Name</label>
+                            <input type="text" placeholder="JOHN DOE">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="cart-summary">
+                <h3>Order Summary</h3>
+                
+                <!-- Order Items -->
+                <div style="margin: 1.5rem 0; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border-light);">
+                    <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=80&h=80&fit=crop" alt="Product" style="width: 60px; height: 60px; border-radius: 8px; object-fit: cover;">
+                        <div style="flex: 1;">
+                            <h4 style="font-size: 0.95rem; margin-bottom: 0.25rem;">Premium Smartphone</h4>
+                            <p style="font-size: 0.85rem; color: #666;">Qty: 1</p>
+                            <p style="font-weight: 700; color: var(--primary-orange);">KOF 173,000</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=80&h=80&fit=crop" alt="Product" style="width: 60px; height: 60px; border-radius: 8px; object-fit: cover;">
+                        <div style="flex: 1;">
+                            <h4 style="font-size: 0.95rem; margin-bottom: 0.25rem;">Wireless Headphones</h4>
+                            <p style="font-size: 0.85rem; color: #666;">Qty: 1</p>
+                            <p style="font-weight: 700; color: var(--primary-orange);">KES 8,500</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=80&h=80&fit=crop" alt="Product" style="width: 60px; height: 60px; border-radius: 8px; object-fit: cover;">
+                        <div style="flex: 1;">
+                            <h4 style="font-size: 0.95rem; margin-bottom: 0.25rem;">Organic Shea Butter (2x)</h4>
+                            <p style="font-size: 0.85rem; color: #666;">Qty: 2</p>
+                            <p style="font-weight: 700; color: var(--primary-orange);">GHS 100</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$750.00</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span style="color: #00693E;">FREE</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Tax (6%)</span>
+                    <span>$45.00</span>
+                </div>
+                
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span style="color: #F05A28;">$795.00</span>
+                </div>
+
+                <button class="btn btn-success" style="width: 100%; margin-bottom: 1rem;">Complete Purchase</button>
+                <a href="cart.html" class="btn btn-outline" style="width: 100%; text-align: center;">Back to Cart</a>
+
+                <div style="margin-top: 2rem; padding: 1rem; background: #E8F5E9; border-radius: 8px; text-align: center;">
+                    <span style="font-size: 1.2rem;">🔒</span>
+                    <p style="font-size: 0.9rem; color: #2E7D32; margin-top: 0.5rem; font-weight: 600;">Secure Checkout</p>
+                    <p style="font-size: 0.85rem; color: #666; margin-top: 0.25rem;">Your information is protected</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About GloAfrix</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Marketplace</h3>
+                <ul>
+                    <li><a href="products.html">Shop Products</a></li>
+                    <li><a href="services.html">Browse Services</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="#">Deals & Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Sell & Provide</h3>
+                <ul>
+                    <li><a href="seller-dashboard.html">Become a Seller</a></li>
+                    <li><a href="provider-dashboard.html">Become a Provider</a></li>
+                    <li><a href="#">Seller Hub</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GloAfrix. All rights reserved. Built for Africa, by Africa.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <div class="mobile-nav-items">
+            <a href="index.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="products.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">🛒</span>
+                <span>Products</span>
+            </a>
+            <a href="services.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">💼</span>
+                <span>Services</span>
+            </a>
+            <a href="cart.html" class="mobile-nav-item active">
+                <span class="mobile-nav-icon">🛍️</span>
+                <span>Cart</span>
+            </a>
+            <a href="buyer-dashboard.html" class="mobile-nav-item">
+                <span class="mobile-nav-icon">👤</span>
+                <span>Account</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
