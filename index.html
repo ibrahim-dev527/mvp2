@@ -6,145 +6,254 @@
     <title>GloAfrix - Africa's Trusted Marketplace for Products & Services</title>
     <link rel="stylesheet" href="styles.css">
     <style>
-        /* Header Call-to-Order Animation */
-        @keyframes zoomInNumber {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.15); }
+        /* Header Restructure */
+        .main-header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
 
-        @keyframes zoomOutText {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(0.9); }
+        /* Row 1 - Logo | Animated Text | Account */
+        .header-row-1 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid #E5E5E5;
         }
 
-        .call-to-order {
+        .animated-tagline {
+            flex: 1;
+            text-align: center;
+            font-size: 1rem;
+            color: #666;
+            animation: fadeInOut 4s ease-in-out infinite;
+        }
+
+        @keyframes fadeInOut {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        /* Account Icon Dropdown */
+        .account-wrapper {
+            position: relative;
+        }
+
+        .account-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #F05A28, #E64A19);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .account-icon:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 12px rgba(240, 90, 40, 0.3);
+        }
+
+        .account-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: white;
+        }
+
+        .account-dropdown {
+            position: absolute;
+            top: 50px;
+            right: 0;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            min-width: 200px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s;
+            z-index: 1001;
+        }
+
+        .account-dropdown.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .account-dropdown a {
+            display: block;
+            padding: 1rem 1.5rem;
+            color: #1A1A1A;
+            text-decoration: none;
+            transition: all 0.3s;
+            border-bottom: 1px solid #E5E5E5;
+        }
+
+        .account-dropdown a:last-child {
+            border-bottom: none;
+        }
+
+        .account-dropdown a:hover {
+            background: #FFF5F0;
+            color: #F05A28;
+        }
+
+        /* Row 2 - Categories | Cart + Menu */
+        .header-row-2 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 2rem;
+            background: #F5F5F5;
+        }
+
+        .categories-dropdown {
+            position: relative;
+        }
+
+        .categories-btn {
             display: flex;
             align-items: center;
             gap: 0.5rem;
-            background: linear-gradient(135deg, #00693E, #00502D);
             padding: 0.75rem 1.5rem;
+            background: white;
+            border: 1px solid #E5E5E5;
             border-radius: 8px;
-            color: white;
-            text-decoration: none;
+            cursor: pointer;
             transition: all 0.3s;
         }
 
-        .call-to-order:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0, 105, 62, 0.3);
+        .categories-btn:hover {
+            border-color: #F05A28;
+            background: #FFF5F0;
         }
 
-        .call-icon {
+        .header-icons {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .header-icon {
+            position: relative;
+            cursor: pointer;
             font-size: 1.5rem;
+            transition: all 0.3s;
         }
 
-        .call-number {
-            font-size: 1.25rem;
+        .header-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #F05A28;
+            color: white;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
             font-weight: 700;
-            animation: zoomInNumber 2s ease-in-out infinite;
         }
 
-        .call-text {
-            font-size: 0.85rem;
-            opacity: 0.9;
-            animation: zoomOutText 2s ease-in-out infinite;
-        }
-
-        /* Large Search Box Below Header */
-        .hero-search-container {
+        /* Row 3 - Full Width Search */
+        .header-row-3 {
+            padding: 1rem 2rem;
             background: white;
-            padding: 1.5rem 2rem;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
         }
 
-        .hero-search-box {
+        .full-search-bar {
             max-width: 1400px;
             margin: 0 auto;
             display: flex;
-            gap: 1rem;
-            align-items: center;
+            gap: 0.5rem;
         }
 
-        .hero-search-input {
+        .full-search-bar input {
             flex: 1;
-            display: flex;
-            background: #F5F5F5;
+            padding: 1rem 1.5rem;
+            border: 2px solid #E5E5E5;
             border-radius: 8px;
-            overflow: hidden;
-            border: 2px solid transparent;
+            font-size: 1rem;
+            outline: none;
             transition: all 0.3s;
         }
 
-        .hero-search-input:focus-within {
+        .full-search-bar input:focus {
             border-color: #F05A28;
             box-shadow: 0 0 0 3px rgba(240, 90, 40, 0.1);
         }
 
-        .hero-search-input input {
-            flex: 1;
-            padding: 1rem 1.5rem;
-            border: none;
-            background: transparent;
-            font-size: 1rem;
-            outline: none;
-        }
-
-        .hero-search-input button {
-            padding: 1rem 2rem;
+        .full-search-bar button {
+            padding: 1rem 2.5rem;
             background: #F05A28;
             border: none;
             color: white;
+            border-radius: 8px;
             font-weight: 600;
             cursor: pointer;
             transition: all 0.3s;
         }
 
-        .hero-search-input button:hover {
+        .full-search-bar button:hover {
             background: #E64A19;
         }
 
-        .search-category-select {
-            padding: 1rem 1.5rem;
-            border: 2px solid #E5E5E5;
-            border-radius: 8px;
-            font-size: 1rem;
-            cursor: pointer;
-            background: white;
-        }
-
-        /* Hero Slider Section */
-        .hero-slider-section {
+        /* Hero Section - No White Background */
+        .hero-section {
             position: relative;
             height: 33vh;
-            min-height: 350px;
+            min-height: 400px;
             overflow: hidden;
-            background: #f5f5f5;
+            background: linear-gradient(135deg, #F05A28, #E64A19);
         }
 
         .hero-slider {
             position: relative;
             width: 100%;
             height: 100%;
-            overflow: hidden;
         }
 
         .slider-track {
             display: flex;
             height: 100%;
-            transition: transform 0.5s ease-in-out;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .slider-slide {
             min-width: 100%;
             height: 100%;
-            position: relative;
             background-size: cover;
             background-position: center;
+            position: relative;
             display: flex;
             align-items: center;
         }
 
+        .slider-slide::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to right, rgba(0,0,0,0.6), transparent);
+        }
+
         .slide-content {
+            position: relative;
+            z-index: 2;
             max-width: 1400px;
             margin: 0 auto;
             padding: 0 2rem;
@@ -152,24 +261,20 @@
         }
 
         .slide-text {
-            max-width: 600px;
-            background: rgba(255, 255, 255, 0.95);
-            padding: 2.5rem;
-            border-radius: 16px;
-            backdrop-filter: blur(10px);
+            max-width: 550px;
+            color: white;
         }
 
         .slide-text h2 {
             font-size: 2.5rem;
             margin-bottom: 1rem;
-            color: #1A1A1A;
             line-height: 1.2;
         }
 
         .slide-text p {
             font-size: 1.15rem;
-            color: #666;
             margin-bottom: 1.5rem;
+            opacity: 0.95;
         }
 
         .slide-cta {
@@ -204,311 +309,366 @@
             border-radius: 6px;
         }
 
-        .slider-arrow {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            width: 50px;
-            height: 50px;
-            background: rgba(255, 255, 255, 0.9);
-            border: none;
-            border-radius: 50%;
-            cursor: pointer;
-            font-size: 1.5rem;
+        /* Uniform Card Sizes */
+        .product-card,
+        .service-card {
+            width: 100%;
+            max-width: 100%;
+            min-height: 380px;
+        }
+
+        .product-card .product-image,
+        .service-card .service-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Mobile Auto-Swipe Carousel */
+        .mobile-hero-carousel {
+            display: none;
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+            background: #f5f5f5;
+        }
+
+        .mobile-carousel-track {
             display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.3s;
-            z-index: 10;
+            height: 100%;
+            transition: transform 0.6s ease-in-out;
         }
 
-        .slider-arrow:hover {
-            background: white;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        }
-
-        .slider-arrow.prev {
-            left: 20px;
-        }
-
-        .slider-arrow.next {
-            right: 20px;
-        }
-
-        /* Countdown Timer */
-        .countdown-timer {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: #C62828;
-            color: white;
-            padding: 0.75rem 1.5rem;
-            border-radius: 8px;
-            font-weight: 600;
-            margin-bottom: 1rem;
-        }
-
-        .timer-unit {
-            display: flex;
-            align-items: center;
-            gap: 0.25rem;
-        }
-
-        .timer-number {
-            font-size: 1.25rem;
-            font-weight: 700;
+        .mobile-carousel-slide {
+            min-width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
         }
 
         /* Mobile Responsive */
         @media (max-width: 768px) {
-            .hero-slider-section {
-                height: auto;
-                min-height: 300px;
+            .header-row-1 {
+                padding: 0.75rem 1rem;
             }
 
-            .slide-text {
-                padding: 1.5rem;
+            .header-row-2,
+            .header-row-3 {
+                padding: 0.75rem 1rem;
             }
 
-            .slide-text h2 {
-                font-size: 1.75rem;
+            .animated-tagline {
+                font-size: 0.85rem;
             }
 
-            .slide-text p {
-                font-size: 1rem;
+            .account-icon {
+                width: 35px;
+                height: 35px;
             }
 
-            .slider-arrow {
-                width: 40px;
-                height: 40px;
-                font-size: 1.2rem;
+            .categories-btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
             }
 
-            .slider-arrow.prev {
-                left: 10px;
+            .header-icons {
+                gap: 1rem;
             }
 
-            .slider-arrow.next {
-                right: 10px;
-            }
-
-            /* Mobile Search */
-            .hero-search-box {
+            .full-search-bar {
                 flex-direction: column;
             }
 
-            .search-category-select {
+            .full-search-bar input,
+            .full-search-bar button {
                 width: 100%;
             }
 
-            .call-to-order {
-                padding: 0.5rem 1rem;
-            }
-
-            .call-number {
-                font-size: 1rem;
-            }
-
-            /* Mobile Carousel for Products */
-            .mobile-carousel {
-                display: flex;
-                overflow-x: auto;
-                scroll-snap-type: x mandatory;
-                gap: 1rem;
-                padding: 1rem 0;
-                -webkit-overflow-scrolling: touch;
-            }
-
-            .mobile-carousel::-webkit-scrollbar {
+            /* Hide desktop hero, show mobile carousel */
+            .hero-section {
                 display: none;
             }
 
-            .mobile-carousel .product-card {
-                scroll-snap-align: start;
-                min-width: 45%;
-                flex-shrink: 0;
+            .mobile-hero-carousel {
+                display: block;
             }
 
-            .mobile-carousel .product-card:last-child {
-                margin-right: 1rem;
+            /* Mobile product grid */
+            .grid-auto {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+
+            .product-card,
+            .service-card {
+                min-height: 340px;
+            }
+
+            .product-card .product-image,
+            .service-card .service-image {
+                height: 180px;
+            }
+
+            body {
+                padding-bottom: 70px;
             }
         }
 
-        /* Featured Section Styling */
-        .featured-section {
-            background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
-            padding: 2rem;
-            border-radius: 12px;
-            margin-bottom: 2rem;
+        /* Hamburger Menu */
+        .hamburger-menu {
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer;
+            padding: 0.5rem;
         }
 
-        .section-badge {
-            display: inline-block;
+        .hamburger-menu span {
+            width: 25px;
+            height: 3px;
+            background: #1A1A1A;
+            border-radius: 2px;
+            transition: all 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            .hamburger-menu {
+                display: flex;
+            }
+        }
+
+        /* Mobile Menu Panel */
+        .mobile-menu-panel {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 300px;
+            height: 100vh;
+            background: white;
+            box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+            z-index: 2000;
+            transition: right 0.3s ease-in-out;
+            overflow-y: auto;
+        }
+
+        .mobile-menu-panel.active {
+            right: 0;
+        }
+
+        .mobile-menu-header {
+            padding: 1.5rem;
             background: linear-gradient(135deg, #F05A28, #E64A19);
             color: white;
-            padding: 0.5rem 1.5rem;
-            border-radius: 50px;
-            font-weight: 600;
-            margin-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .mobile-menu-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .mobile-menu-items {
+            padding: 1rem 0;
+        }
+
+        .mobile-menu-items a {
+            display: block;
+            padding: 1rem 1.5rem;
+            color: #1A1A1A;
+            text-decoration: none;
+            border-bottom: 1px solid #E5E5E5;
+        }
+
+        .mobile-menu-items a:hover {
+            background: #FFF5F0;
+            color: #F05A28;
+        }
+
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.5);
+            z-index: 1999;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+
+        .menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
         }
     </style>
 </head>
 <body>
     <!-- Header -->
-    <header>
-        <div class="header-container">
+    <header class="main-header">
+        <!-- Row 1: Logo | Animated Text | Account -->
+        <div class="header-row-1">
             <a href="index.html" class="logo">
                 <div class="logo-icon">🌍</div>
                 <span>GloAfrix</span>
             </a>
-            
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="products.html">Marketplace</a>
-                <a href="services.html">Services</a>
-                <a href="categories.html">Categories</a>
-                <a href="wallet.html">Wallet</a>
-            </nav>
 
-            <div class="nav-actions">
-                <!-- Call to Order Box with Animation -->
-                <a href="tel:+233123456789" class="call-to-order">
-                    <span class="call-icon">📞</span>
-                    <div style="display: flex; flex-direction: column; line-height: 1.2;">
-                        <span class="call-number">030 271 4000</span>
-                        <span class="call-text">Call to Order</span>
-                    </div>
-                </a>
-                
-                <a href="login.html" class="btn btn-outline btn-sm">Login</a>
-                <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+            <div class="animated-tagline">
+                Africa's #1 Marketplace for Products & Services
             </div>
 
-            <button class="mobile-menu-btn">☰</button>
+            <div class="account-wrapper">
+                <div class="account-icon" onclick="toggleAccountDropdown()">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                    </svg>
+                </div>
+                <div class="account-dropdown" id="accountDropdown">
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </div>
         </div>
-    </header>
 
-    <!-- Large Search Box Below Header -->
-    <div class="hero-search-container">
-        <div class="hero-search-box">
-            <select class="search-category-select">
-                <option>All Categories</option>
-                <option>Electronics</option>
-                <option>Fashion</option>
-                <option>Beauty</option>
-                <option>Home & Living</option>
-                <option>Services</option>
-            </select>
-            <div class="hero-search-input">
+        <!-- Row 2: All Categories | Cart + Hamburger -->
+        <div class="header-row-2">
+            <div class="categories-dropdown">
+                <div class="categories-btn" onclick="toggleCategories()">
+                    <span>☰</span>
+                    <span>All Categories</span>
+                    <span>▼</span>
+                </div>
+            </div>
+
+            <div class="header-icons">
+                <a href="cart.html" class="header-icon">
+                    🛒
+                    <span class="cart-badge">3</span>
+                </a>
+                <div class="hamburger-menu" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 3: Full Width Search -->
+        <div class="header-row-3">
+            <div class="full-search-bar">
                 <input type="text" placeholder="Search for products, brands, services and categories...">
                 <button>SEARCH</button>
             </div>
         </div>
+    </header>
+
+    <!-- Mobile Menu Panel -->
+    <div class="menu-overlay" id="menuOverlay" onclick="toggleMobileMenu()"></div>
+    <div class="mobile-menu-panel" id="mobileMenuPanel">
+        <div class="mobile-menu-header">
+            <h3>Menu</h3>
+            <button class="mobile-menu-close" onclick="toggleMobileMenu()">✕</button>
+        </div>
+        <div class="mobile-menu-items">
+            <a href="index.html">🏠 Home</a>
+            <a href="products.html">🛒 Marketplace</a>
+            <a href="services.html">💼 Services</a>
+            <a href="categories.html">📂 Categories</a>
+            <a href="wallet.html">💰 Wallet</a>
+            <a href="seller-dashboard.html">🏪 Become a Seller</a>
+            <a href="provider-dashboard.html">👨‍💼 Become a Provider</a>
+            <a href="#">⚙️ Settings</a>
+        </div>
     </div>
 
-    <!-- Hero Slider Section -->
-    <section class="hero-slider-section">
+    <!-- Desktop Hero Slider -->
+    <section class="hero-section">
         <div class="hero-slider">
-            <div class="slider-track" id="sliderTrack">
-                <!-- Slide 1 -->
-                <div class="slider-slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1600&h=600&fit=crop');">
+            <div class="slider-track" id="heroSliderTrack">
+                <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1600&h=600&fit=crop');">
                     <div class="slide-content">
                         <div class="slide-text">
-                            <div class="countdown-timer">
-                                <span>⏰ Time Left:</span>
-                                <div class="timer-unit">
-                                    <span class="timer-number" id="hours">00</span>
-                                    <span>h</span>
-                                </div>
-                                <span>:</span>
-                                <div class="timer-unit">
-                                    <span class="timer-number" id="minutes">00</span>
-                                    <span>m</span>
-                                </div>
-                                <span>:</span>
-                                <div class="timer-unit">
-                                    <span class="timer-number" id="seconds">00</span>
-                                    <span>s</span>
-                                </div>
-                            </div>
                             <h2>New Year Mega Sale</h2>
-                            <p>Up to 60% OFF on selected items. Limited time offer!</p>
+                            <p>Up to 60% OFF on electronics, fashion, and home essentials</p>
                             <div class="slide-cta">
-                                <a href="products.html" class="btn btn-secondary btn-lg">Shop Now</a>
-                                <a href="categories.html" class="btn btn-outline btn-lg" style="background: white;">Browse Categories</a>
+                                <a href="products.html" class="btn btn-white btn-lg">Shop Now</a>
+                                <a href="categories.html" class="btn btn-outline-white btn-lg">Browse Categories</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Slide 2 -->
-                <div class="slider-slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&h=600&fit=crop');">
+                <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&h=600&fit=crop');">
                     <div class="slide-content">
                         <div class="slide-text">
                             <h2>Hire Top African Talent</h2>
-                            <p>Connect with skilled professionals across Africa. Web developers, designers, marketers & more.</p>
+                            <p>Connect with skilled professionals: developers, designers, marketers</p>
                             <div class="slide-cta">
-                                <a href="services.html" class="btn btn-success btn-lg">Browse Services</a>
-                                <a href="provider-dashboard.html" class="btn btn-outline btn-lg" style="background: white;">Become a Provider</a>
+                                <a href="services.html" class="btn btn-white btn-lg">Browse Services</a>
+                                <a href="provider-dashboard.html" class="btn btn-outline-white btn-lg">Become a Provider</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Slide 3 -->
-                <div class="slider-slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1607082349566-187342175e2f?w=1600&h=600&fit=crop');">
+                <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1607082349566-187342175e2f?w=1600&h=600&fit=crop');">
                     <div class="slide-content">
                         <div class="slide-text">
-                            <h2>Your Business, Our Platform</h2>
-                            <p>Join thousands of sellers reaching millions of customers across Africa.</p>
+                            <h2>Start Selling Today</h2>
+                            <p>Join thousands of sellers reaching millions across Africa</p>
                             <div class="slide-cta">
-                                <a href="seller-dashboard.html" class="btn btn-primary btn-lg">Start Selling</a>
-                                <a href="#" class="btn btn-outline btn-lg" style="background: white;">Learn More</a>
+                                <a href="seller-dashboard.html" class="btn btn-white btn-lg">Start Selling</a>
+                                <a href="#" class="btn btn-outline-white btn-lg">Learn More</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Slide 4 -->
-                <div class="slider-slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1588099768531-a72d4a198538?w=1600&h=600&fit=crop');">
+                <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1588099768531-a72d4a198538?w=1600&h=600&fit=crop');">
                     <div class="slide-content">
                         <div class="slide-text">
                             <h2>Premium Electronics</h2>
-                            <p>Latest smartphones, laptops, and gadgets at unbeatable prices.</p>
+                            <p>Latest smartphones, laptops, and gadgets at unbeatable prices</p>
                             <div class="slide-cta">
-                                <a href="products.html?category=electronics" class="btn btn-primary btn-lg">Shop Electronics</a>
-                                <a href="categories.html" class="btn btn-outline btn-lg" style="background: white;">View All Categories</a>
+                                <a href="products.html" class="btn btn-white btn-lg">Shop Electronics</a>
+                                <a href="categories.html" class="btn btn-outline-white btn-lg">View All</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Slider Navigation -->
-            <button class="slider-arrow prev" onclick="prevSlide()">‹</button>
-            <button class="slider-arrow next" onclick="nextSlide()">›</button>
-            
-            <div class="slider-nav" id="sliderDots"></div>
+            <div class="slider-nav" id="heroSliderDots"></div>
         </div>
     </section>
 
-    <!-- Featured Products Section -->
-    <div class="container">
-        <div class="featured-section">
-            <span class="section-badge">🔥 Top Deals</span>
-            <h2 style="font-size: 2rem; margin-bottom: 1rem;">Flash Sale - Today Only!</h2>
+    <!-- Mobile Hero Carousel (Auto-Swipe) -->
+    <div class="mobile-hero-carousel">
+        <div class="mobile-carousel-track" id="mobileCarouselTrack">
+            <div class="mobile-carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=400&fit=crop');"></div>
+            <div class="mobile-carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=400&fit=crop');"></div>
+            <div class="mobile-carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1607082349566-187342175e2f?w=800&h=400&fit=crop');"></div>
+            <div class="mobile-carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1588099768531-a72d4a198538?w=800&h=400&fit=crop');"></div>
         </div>
+    </div>
 
+    <!-- Featured Products -->
+    <div class="container">
         <div class="section-header">
             <h2>Featured Products</h2>
             <a href="products.html" class="see-all">See all →</a>
         </div>
         
-        <div class="grid grid-auto" id="featuredProducts">
-            <!-- Products will be here - keeping original products -->
+        <div class="grid grid-auto">
             <div class="product-card">
                 <button class="wishlist-btn">♡</button>
-                <span class="product-badge">Hot Deal</span>
+                <span class="product-badge">-41%</span>
                 <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop" alt="Smartphone" class="product-image">
                 <div class="product-info">
                     <h3 class="product-title">Premium Smartphone</h3>
@@ -518,7 +678,7 @@
                         <span class="rating-count">(248)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 1,880.45 <span class="product-price-old">GHS 3,200</span></span>
+                        <span class="product-price">GHS 1,880 <span class="product-price-old">GHS 3,200</span></span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -529,14 +689,14 @@
                 <span class="product-badge" style="background: #00693E;">-50%</span>
                 <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=300&fit=crop" alt="Fashion" class="product-image">
                 <div class="product-info">
-                    <h3 class="product-title">Blouse Dresses, Casual Free...</h3>
-                    <p class="product-vendor">Fashion Store</p>
+                    <h3 class="product-title">African Print Dress</h3>
+                    <p class="product-vendor">Fashion Hub</p>
                     <div class="product-rating">
                         <span class="stars">★★★★☆</span>
                         <span class="rating-count">(132)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 41.00 <span class="product-price-old">GHS 47.25</span></span>
+                        <span class="product-price">GHS 41 <span class="product-price-old">GHS 82</span></span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -547,13 +707,13 @@
                 <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400&h=300&fit=crop" alt="Beauty" class="product-image">
                 <div class="product-info">
                     <h3 class="product-title">Organic Shea Butter</h3>
-                    <p class="product-vendor">Natural Beauty Co</p>
+                    <p class="product-vendor">Natural Beauty</p>
                     <div class="product-rating">
                         <span class="stars">★★★★★</span>
                         <span class="rating-count">(456)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 50.00</span>
+                        <span class="product-price">GHS 50</span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -561,16 +721,16 @@
 
             <div class="product-card">
                 <button class="wishlist-btn">♡</button>
-                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Electronics" class="product-image">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Headphones" class="product-image">
                 <div class="product-info">
                     <h3 class="product-title">Wireless Headphones</h3>
-                    <p class="product-vendor">AudioPro Kenya</p>
+                    <p class="product-vendor">AudioPro</p>
                     <div class="product-rating">
                         <span class="stars">★★★★★</span>
                         <span class="rating-count">(312)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 170.00</span>
+                        <span class="product-price">GHS 170</span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -582,13 +742,13 @@
                 <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop" alt="Furniture" class="product-image">
                 <div class="product-info">
                     <h3 class="product-title">Wooden Armchair</h3>
-                    <p class="product-vendor">HomeStyle SA</p>
+                    <p class="product-vendor">HomeStyle</p>
                     <div class="product-rating">
                         <span class="stars">★★★★☆</span>
                         <span class="rating-count">(89)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 320.00</span>
+                        <span class="product-price">GHS 320</span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -596,16 +756,17 @@
 
             <div class="product-card">
                 <button class="wishlist-btn">♡</button>
+                <span class="product-badge" style="background: #E91E63;">-29%</span>
                 <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop" alt="Sneakers" class="product-image">
                 <div class="product-info">
                     <h3 class="product-title">Premium Sneakers</h3>
-                    <p class="product-vendor">FootWear Lagos</p>
+                    <p class="product-vendor">FootWear</p>
                     <div class="product-rating">
                         <span class="stars">★★★★☆</span>
                         <span class="rating-count">(176)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 250.00 <span class="product-price-old">GHS 350.00</span></span>
+                        <span class="product-price">GHS 250 <span class="product-price-old">GHS 350</span></span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -615,14 +776,14 @@
                 <button class="wishlist-btn">♡</button>
                 <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&h=300&fit=crop" alt="Coffee" class="product-image">
                 <div class="product-info">
-                    <h3 class="product-title">Ethiopian Coffee Beans</h3>
-                    <p class="product-vendor">Addis Coffee Co</p>
+                    <h3 class="product-title">Ethiopian Coffee</h3>
+                    <p class="product-vendor">Coffee Co</p>
                     <div class="product-rating">
                         <span class="stars">★★★★★</span>
                         <span class="rating-count">(523)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 90.00</span>
+                        <span class="product-price">GHS 90</span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -630,17 +791,16 @@
 
             <div class="product-card">
                 <button class="wishlist-btn">♡</button>
-                <span class="product-badge" style="background: #E91E63;">Sale</span>
                 <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?w=400&h=300&fit=crop" alt="Laptop" class="product-image">
                 <div class="product-info">
                     <h3 class="product-title">Business Laptop</h3>
-                    <p class="product-vendor">TechZone Nigeria</p>
+                    <p class="product-vendor">TechZone</p>
                     <div class="product-rating">
                         <span class="stars">★★★★★</span>
                         <span class="rating-count">(198)</span>
                     </div>
                     <div class="product-footer">
-                        <span class="product-price">GHS 4,500.00</span>
+                        <span class="product-price">GHS 4,500</span>
                         <button class="btn-add-cart">Add to Cart</button>
                     </div>
                 </div>
@@ -648,60 +808,54 @@
         </div>
     </div>
 
-    <!-- Top Services Section -->
+    <!-- Top Services -->
     <div class="container" style="background: #FFF5F0; margin: 0; padding: 4rem 2rem; max-width: 100%;">
         <div class="container">
-            <div class="featured-section" style="background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);">
-                <span class="section-badge" style="background: linear-gradient(135deg, #00693E, #00502D);">💼 Services</span>
-                <h2 style="font-size: 2rem; margin-bottom: 1rem;">Hire Top African Professionals</h2>
-            </div>
-
             <div class="section-header">
                 <h2>Top Services</h2>
                 <a href="services.html" class="see-all">See all →</a>
             </div>
             
             <div class="grid grid-auto">
-                <!-- Keeping original service cards -->
                 <div class="service-card">
-                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" alt="Web Development" class="service-image">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" alt="Web Dev" class="service-image">
                     <div class="service-info">
                         <div class="service-provider">
                             <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop" alt="Provider" class="provider-avatar">
                             <div class="provider-details">
                                 <h4>Kwame Mensah</h4>
-                                <p>★★★★★ (156 reviews)</p>
+                                <p>★★★★★ (156)</p>
                             </div>
                         </div>
-                        <h3 class="service-title">Professional Web Development</h3>
+                        <h3 class="service-title">Web Development</h3>
                         <div class="service-meta">
                             <span>⏱️ 14 days</span>
                             <span>🔄 3 revisions</span>
                         </div>
                         <div class="service-footer">
-                            <span class="service-price">$500 <small>starting at</small></span>
+                            <span class="service-price">$500 <small>from</small></span>
                             <button class="btn-hire">Hire Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card">
-                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop" alt="Graphic Design" class="service-image">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop" alt="Graphics" class="service-image">
                     <div class="service-info">
                         <div class="service-provider">
                             <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop" alt="Provider" class="provider-avatar">
                             <div class="provider-details">
                                 <h4>Aisha Okafor</h4>
-                                <p>★★★★★ (289 reviews)</p>
+                                <p>★★★★★ (289)</p>
                             </div>
                         </div>
-                        <h3 class="service-title">Brand Identity & Logo Design</h3>
+                        <h3 class="service-title">Logo Design</h3>
                         <div class="service-meta">
                             <span>⏱️ 7 days</span>
                             <span>🔄 5 revisions</span>
                         </div>
                         <div class="service-footer">
-                            <span class="service-price">$150 <small>starting at</small></span>
+                            <span class="service-price">$150 <small>from</small></span>
                             <button class="btn-hire">Hire Now</button>
                         </div>
                     </div>
@@ -714,16 +868,16 @@
                             <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop" alt="Provider" class="provider-avatar">
                             <div class="provider-details">
                                 <h4>Chidi Nwankwo</h4>
-                                <p>★★★★☆ (412 reviews)</p>
+                                <p>★★★★☆ (412)</p>
                             </div>
                         </div>
-                        <h3 class="service-title">Express Delivery Services</h3>
+                        <h3 class="service-title">Express Delivery</h3>
                         <div class="service-meta">
                             <span>⏱️ Same day</span>
                             <span>📦 Insured</span>
                         </div>
                         <div class="service-footer">
-                            <span class="service-price">$10 <small>starting at</small></span>
+                            <span class="service-price">$10 <small>from</small></span>
                             <button class="btn-hire">Hire Now</button>
                         </div>
                     </div>
@@ -736,16 +890,16 @@
                             <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop" alt="Provider" class="provider-avatar">
                             <div class="provider-details">
                                 <h4>Zainab Ibrahim</h4>
-                                <p>★★★★★ (198 reviews)</p>
+                                <p>★★★★★ (198)</p>
                             </div>
                         </div>
-                        <h3 class="service-title">Mobile App Development</h3>
+                        <h3 class="service-title">Mobile App Dev</h3>
                         <div class="service-meta">
                             <span>⏱️ 30 days</span>
                             <span>🔄 Unlimited</span>
                         </div>
                         <div class="service-footer">
-                            <span class="service-price">$2,000 <small>starting at</small></span>
+                            <span class="service-price">$2,000 <small>from</small></span>
                             <button class="btn-hire">Hire Now</button>
                         </div>
                     </div>
@@ -803,7 +957,7 @@
         </div>
     </footer>
 
-    <!-- Mobile Bottom Navigation -->
+    <!-- Mobile Bottom Nav -->
     <div class="mobile-bottom-nav">
         <div class="mobile-nav-items">
             <a href="index.html" class="mobile-nav-item active">
@@ -829,80 +983,143 @@
         </div>
     </div>
 
-    <!-- JavaScript for Slider and Countdown -->
+    <!-- Complete JavaScript -->
     <script>
-        // Hero Slider Functionality
-        let currentSlide = 0;
-        const slides = document.querySelectorAll('.slider-slide');
-        const totalSlides = slides.length;
-        const sliderTrack = document.getElementById('sliderTrack');
-        const dotsContainer = document.getElementById('sliderDots');
+        // Account Dropdown Toggle
+        function toggleAccountDropdown() {
+            const dropdown = document.getElementById('accountDropdown');
+            dropdown.classList.toggle('active');
+        }
 
-        // Create dots
-        for (let i = 0; i < totalSlides; i++) {
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            const accountWrapper = document.querySelector('.account-wrapper');
+            const dropdown = document.getElementById('accountDropdown');
+            
+            if (!accountWrapper.contains(event.target)) {
+                dropdown.classList.remove('active');
+            }
+        });
+
+        // Categories Dropdown (placeholder)
+        function toggleCategories() {
+            alert('Categories dropdown coming soon!');
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const panel = document.getElementById('mobileMenuPanel');
+            const overlay = document.getElementById('menuOverlay');
+            
+            panel.classList.toggle('active');
+            overlay.classList.toggle('active');
+            
+            // Prevent body scroll when menu is open
+            document.body.style.overflow = panel.classList.contains('active') ? 'hidden' : '';
+        }
+
+        // Desktop Hero Slider
+        let currentHeroSlide = 0;
+        const heroSlides = document.querySelectorAll('.slider-slide');
+        const totalHeroSlides = heroSlides.length;
+        const heroTrack = document.getElementById('heroSliderTrack');
+        const heroDotsContainer = document.getElementById('heroSliderDots');
+
+        // Create dots for desktop hero
+        for (let i = 0; i < totalHeroSlides; i++) {
             const dot = document.createElement('div');
             dot.className = 'slider-dot';
             if (i === 0) dot.classList.add('active');
-            dot.onclick = () => goToSlide(i);
-            dotsContainer.appendChild(dot);
+            dot.onclick = () => goToHeroSlide(i);
+            heroDotsContainer.appendChild(dot);
         }
 
-        function updateSlider() {
-            sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+        function updateHeroSlider() {
+            heroTrack.style.transform = `translateX(-${currentHeroSlide * 100}%)`;
             
-            // Update dots
-            document.querySelectorAll('.slider-dot').forEach((dot, index) => {
-                dot.classList.toggle('active', index === currentSlide);
+            document.querySelectorAll('#heroSliderDots .slider-dot').forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentHeroSlide);
             });
         }
 
-        function nextSlide() {
-            currentSlide = (currentSlide + 1) % totalSlides;
-            updateSlider();
+        function nextHeroSlide() {
+            currentHeroSlide = (currentHeroSlide + 1) % totalHeroSlides;
+            updateHeroSlider();
         }
 
-        function prevSlide() {
-            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
-            updateSlider();
+        function goToHeroSlide(index) {
+            currentHeroSlide = index;
+            updateHeroSlider();
         }
 
-        function goToSlide(index) {
-            currentSlide = index;
-            updateSlider();
-        }
+        // Auto-advance desktop hero every 5 seconds
+        setInterval(nextHeroSlide, 5000);
 
-        // Auto-advance slider every 5 seconds
-        setInterval(nextSlide, 5000);
+        // Mobile Auto-Swipe Carousel
+        let currentMobileSlide = 0;
+        const mobileSlides = document.querySelectorAll('.mobile-carousel-slide');
+        const totalMobileSlides = mobileSlides.length;
+        const mobileTrack = document.getElementById('mobileCarouselTrack');
 
-        // Countdown Timer
-        function updateCountdown() {
-            const now = new Date();
-            const tomorrow = new Date(now);
-            tomorrow.setHours(24, 0, 0, 0);
-            
-            const diff = tomorrow - now;
-            
-            const hours = Math.floor(diff / (1000 * 60 * 60));
-            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-            
-            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
-            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
-            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
-        }
-
-        // Update countdown every second
-        updateCountdown();
-        setInterval(updateCountdown, 1000);
-
-        // Mobile: Convert product grid to carousel on small screens
-        if (window.innerWidth <= 768) {
-            const productGrid = document.getElementById('featuredProducts');
-            if (productGrid) {
-                productGrid.classList.remove('grid', 'grid-auto');
-                productGrid.classList.add('mobile-carousel');
+        function updateMobileCarousel() {
+            if (mobileTrack) {
+                mobileTrack.style.transform = `translateX(-${currentMobileSlide * 100}%)`;
             }
         }
+
+        function nextMobileSlide() {
+            currentMobileSlide = (currentMobileSlide + 1) % totalMobileSlides;
+            updateMobileCarousel();
+        }
+
+        // Auto-advance mobile carousel every 6 seconds
+        setInterval(nextMobileSlide, 6000);
+
+        // Responsive handler
+        function handleResize() {
+            // Ensure proper display on resize
+            if (window.innerWidth > 768) {
+                document.body.style.overflow = '';
+                document.getElementById('mobileMenuPanel').classList.remove('active');
+                document.getElementById('menuOverlay').classList.remove('active');
+            }
+        }
+
+        window.addEventListener('resize', handleResize);
+
+        // Touch swipe support for mobile carousel
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        const mobileCarousel = document.querySelector('.mobile-hero-carousel');
+        if (mobileCarousel) {
+            mobileCarousel.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+            });
+
+            mobileCarousel.addEventListener('touchend', (e) => {
+                touchEndX = e.changedTouches[0].screenX;
+                handleSwipe();
+            });
+
+            function handleSwipe() {
+                if (touchStartX - touchEndX > 50) {
+                    // Swipe left
+                    nextMobileSlide();
+                }
+                if (touchEndX - touchStartX > 50) {
+                    // Swipe right
+                    currentMobileSlide = (currentMobileSlide - 1 + totalMobileSlides) % totalMobileSlides;
+                    updateMobileCarousel();
+                }
+            }
+        }
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateHeroSlider();
+            updateMobileCarousel();
+        });
     </script>
 </body>
 </html>
